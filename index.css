@@ -1,0 +1,45 @@
+/* Basic styling for logo and brand name */
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 60px; /* Adjust as needed */
+  margin-right: 15px;
+}
+
+.brand-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  color: #333;
+}
+
+/* Style for the navbar */
+.navbar {
+  padding: 10px 20px;
+  background-color: #f8f9fa;
+  margin-bottom: 0; /* Remove bottom margin */
+}
+
+.nav-link {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  color: #555;
+}
+
+
+
+/* Hover animation for buttons */
+.btn-hover {
+  background-color: #ffc107;
+  color: #fff;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-hover:hover {
+  background-color: hwb(14 14% 0% / 0.207);
+  transform: scale(1.1);
+}
+
+

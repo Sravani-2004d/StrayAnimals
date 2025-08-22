@@ -1,0 +1,33 @@
+.footer-section {
+    background-color: #333; /* Dark background color */
+    color: #fff; /* White text for contrast */
+    padding: 40px 0; /* Padding for spacing */
+}
+
+.footer-section h5 {
+    margin-bottom: 20px; /* Space below headings */
+    font-size: 1.5rem; /* Heading size */
+}
+
+.contact-info, .quick-links {
+    list-style: none; /* Remove default list styling */
+    padding: 0; /* Remove padding */
+}
+
+.contact-info li, .quick-links li {
+    margin-bottom: 10px; /* Space between list items */
+}
+
+.quick-links a {
+    color: #fff; /* White links */
+    text-decoration: none; /* Remove underline */
+}
+
+.quick-links a:hover {
+    text-decoration: underline; /* Underline on hover */
+}
+
+.text-center {
+    text-align: center; /* Center text */
+    margin-top: 20px; /* Space above copyright */
+}

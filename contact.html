@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="privacycontact.css"> <!-- Link to your CSS file -->
+</head>
+<body>
+    <header>
+        <h1>Contact Us</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Get in Touch</h2>
+            <p>If you have any questions or inquiries, please fill out the form below:</p>
+            <form action="submit-form.php" method="post"> <!-- Action should lead to your server-side script -->
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+        <section>
+            <h2>Contact Information</h2>
+            <p><strong>Email:</strong> support@yourwebsite.com</p>
+            <p><strong>Phone:</strong> +1 (234) 567-8901</p>
+            <p><strong>Address:</strong> 123 Animal Shelter Rd, City, Country</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Home For Hopeful Hearts. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

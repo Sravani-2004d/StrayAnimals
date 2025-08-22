@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home for Hopeful Hearts</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="index.css">
+    <!-- Custom JavaScript -->
+    <script src="index.js" defer></script>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.0.7/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <style>
+        /* Custom Styles */
+        body {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .navbar {
+            padding: 1rem 2rem;
+            background-color: rgba(255, 255, 255, 0.9);
+        }
+        .navbar .nav-link {
+            color: #333;
+            margin-right: 1rem;
+            font-weight: 500;
+        }
+        .navbar .nav-link:hover {
+            color: #ff6f61;
+        }
+        .logo {
+            width: 80px;
+            height: auto;
+            margin-right: 10px;
+        }
+        .brand-name {
+    font-family: 'Playfair Display', serif; /* Elegant serif font */
+    font-size: 32px; /* Slightly smaller size */
+    color: #3c2208d1; /* Rich brown color */
+    text-align: center; /* Center alignment for emphasis */
+    letter-spacing: 1.5px; /* Spacing between letters for readability */
+    margin: 20px 0; /* Margin for spacing */
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    transition: transform 0.3s ease; /* Smooth transition for hover effect */
+}
+
+.brand-name:hover {
+    transform: scale(1.05); /* Slightly enlarge on hover */
+}
+
+.hero-section {
+    position: relative;
+    background-image: url('https://www.onegreenplanet.org/wp-content/uploads/2023/08/shutterstock_393469561-scaled-e1690981226382.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 10px solid #7D5B3A;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px); /* Frosted glass effect */
+    overflow: hidden; /* Prevent overflow */
+}
+
+.hero-section::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to top right, rgba(255, 255, 255, 0.2), rgba(0, 0, 0, 0.4)); /* Diagonal gradient overlay */
+    z-index: 1;
+}
+
+.hero-section h1, .hero-section p {
+    position: relative;
+    color: #fff;
+    z-index: 2;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    transition: transform 0.3s ease; /* Animation for hover effect */
+}
+
+.hero-section h1:hover {
+    transform: scale(1.05); /* Scale effect on hover */
+}
+
+.hero-section p {
+    font-size: 1.5rem;
+    margin-top: 10px;
+}
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 80vh;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+        }
+        .hero-content {
+            position: relative;
+            color: #fff;
+            text-align: center;
+            z-index: 2;
+        }
+        .hero-content h1 {
+            font-size: 60px;
+            margin-bottom: 20px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .hero-content h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+            font-family:  'Gill Sans', sans-serif;
+        }
+        .hero-content p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .btn-hero {
+            background-color: #ff6f61;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            border-radius: 30px;
+        }
+        .btn-hero:hover {
+            background-color: #ff4b47;
+        }
+        .mission-section {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.mission-section h2 {
+    margin-bottom: 30px;
+    font-size: 45px;
+    color: #333;
+}
+
+.carousel-item img {
+    height: 400px; /* Adjust based on your layout */
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.5); /* Optional: dark background for text visibility */
+    padding: 20px;
+    border-radius: 5px;
+}
+        .footer {
+            background-color: #333;
+            color: #fff;
+            padding: 30px 0;
+        }
+        .footer a {
+            color: #ff6f61;
+        }
+        .social-icons a {
+            color: #fff;
+            margin-right: 15px;
+            font-size: 20px;
+        }
+        .social-icons a:hover {
+            color: #ff6f61;
+        }
+    </style>
+</head>
+<body>
+    <!-- available pets section -->
+    <!-- available pets section -->
+<div class="fixed-button">
+    <a href="pets.html">
+        <svg class="ico--left" width="20" height="17" viewBox="0 0 20 17">
+            <path d="M17.8246 7.4299H0V9.29145H17.8246L12.2047 16L13.6589 16.8982L19.4269 10.0128C20.191 9.10064 20.191 7.61838 19.4269 6.70622L13.809 0L12.3548 0.89587L17.8246 7.4299Z"></path>
+        </svg>
+        Available Pets
+    </a>
+</div>
+
+    <style>
+
+.fixed-button {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+}
+
+.fixed-button a {
+    display: inline-flex;
+    align-items: center;
+    padding: 1rem 1.2rem;
+    font-size: 1.12rem;
+    background-color: hsla(29, 100%, 50%, 0.81); /* Changed background color */
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    border-radius: 20px; /* More rounded corners */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Added shadow */
+    transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+    border: 2px solid transparent; /* Initially transparent border */
+}
+
+.fixed-button a svg {
+    margin-right: 8px; /* Space between icon and text */
+    transition: transform 0.3s;
+}
+
+.fixed-button a:hover {
+    background-color: #00ff00; /* Darker green on hover */
+    transform: scale(1.1);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15); /* Enhanced shadow on hover */
+    border-color: black; /* Black border on hover */
+}
+
+.fixed-button a:hover svg {
+    transform: translateX(5px); /* Move icon to the right on hover */
+}
+
+    </style>
+
+
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="data:image/jpeg;base64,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" class="logo" alt="Stray Animal Help Logo">
+                <span class="brand-name">Home for Hopeful Hearts</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"><i class="fas fa-bars"></i></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item">
+                        <a class="btn btn-hover" href="aboutus.html">ABOUT US</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-hover" href="adoption.html">ADOPTION PROCESS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-hover" href="donate.html">DONATE</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-hover" href="register.html">REGISTER</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-outline-primary" href="login.html">LOGIN</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-primary ms-2" href="signup.html">SIGN UP</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+     <style>
+        .navbar-nav .nav-item {
+            margin-left: 10px;
+        }
+        .navbar-nav {
+            flex-wrap: nowrap; /* Prevent items from wrapping to the next line */
+        }
+    </style>
+
+    <!-- Hero Section -->
+    <header class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Give a Stray a Second Chance</h1>
+            <p>Your love can make a home for those who need it the most.</p>
+  
+    
+    <h2 class="hero-heading">
+    <span>Welcome to</span>
+    <br>
+    <span id="dynamic-text"></span>
+</h2>
+
+<script>
+  const words = ["Home for Hopeful Hearts", "Find The Perfect Furry Friend For You", "Make a Difference", "Fur-Ever Friends Rescue", "Report Stray Animal"];
+  let i = 0;
+  let txtIndex = 0;
+  let isDeleting = false;
+  const speed = 100;
+
+  function typeWriter() {
+    const currentWord = words[i];
+    const fullTxt = isDeleting ? currentWord.slice(0, txtIndex--) : currentWord.slice(0, txtIndex++);
+    document.getElementById("dynamic-text").innerHTML = fullTxt;
+
+    if (!isDeleting && txtIndex === currentWord.length) {
+      setTimeout(() => (isDeleting = true), 1000);
+    } else if (isDeleting && txtIndex === 0) {
+      isDeleting = false;
+      i = (i + 1) % words.length;
+    }
+
+    setTimeout(typeWriter, isDeleting ? speed / 2 : speed);
+  }
+
+  document.addEventListener("DOMContentLoaded", typeWriter);
+</script>
+
+    </div>
+  </header>
+
+
+    <!-- Canvas Animation Section -->
+    <section class="mission-section">
+      <div class="container">
+          <h2>Our Mission</h2>
+          <div id="missionCarousel" class="carousel slide" data-ride="carousel">
+              <ol class="carousel-indicators">
+                  <li data-target="#missionCarousel" data-slide-to="0" class="active"></li>
+                  <li data-target="#missionCarousel" data-slide-to="1"></li>
+                  <li data-target="#missionCarousel" data-slide-to="2"></li>
+                  <li data-target="#missionCarousel" data-slide-to="3"></li>
+                  <li data-target="#missionCarousel" data-slide-to="4"></li>
+              </ol>
+              <div class="carousel-inner">
+                  <div class="carousel-item active">
+                      <img src="https://www.shutterstock.com/image-photo/happy-family-animal-shelter-choosing-260nw-1079248691.jpg" class="d-block w-100" alt="Mission Image 1">
+                      <div class="carousel-caption d-none d-md-block">
+                          <h5>Our Commitment</h5>
+                          <p>We strive to provide care and protection to all stray animals.</p>
+                      </div>
+                  </div>
+                  <div class="carousel-item">
+                      <img src="https://thumbs.dreamstime.com/b/poor-sad-hungry-dirty-homeless-cat-dog-sleep-street-together-heartbreaking-image-hopeless-homeless-dog-cat-282310543.jpg" class="d-block w-100" alt="Mission Image 2">
+                      <div class="carousel-caption d-none d-md-block">
+                          <h5>Community Involvement</h5>
+                          <p>Together, we can create a safer environment for stray animals.</p>
+                      </div>
+                  </div>
+                  <div class="carousel-item">
+                      <img src="https://images.squarespace-cdn.com/content/v1/604680ffb714284e0e678a3f/1615317075162-X7T2W8QNX507LNRTCPAB/DSC_5953-2-IG.jpg" class="d-block w-100" alt="Mission Image 3">
+                      <div class="carousel-caption d-none d-md-block">
+                          <h5>Get Involved</h5>
+                          <p>Your support can make a significant difference!</p>
+                      </div>
+                  </div>
+                  <div class="carousel-item">
+                      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3Ilmo0CBro94GNwEyw1EjrUJeFls6UlP-AzLVA-bRhRzTiLy7dS0Y2gerZqtsZi0ScO0&usqp=CAU.jpg" class="d-block w-100" alt="Mission Image 4">
+                      <div class="carousel-caption d-none d-md-block">
+                          <h5>Spreading Awareness</h5>
+                          <p>We educate the community about stray animal welfare.</p>
+                      </div>
+                  </div>
+                  <div class="carousel-item">
+                      <img src="https://www.mercurynews.com/wp-content/uploads/2018/12/MIJ-L-TAILS-0101.jpg?w=640.jpg" class="d-block w-100" alt="Mission Image 5">
+                      <div class="carousel-caption d-none d-md-block">
+                          <h5>Finding Homes</h5>
+                          <p>We work tirelessly to find loving homes for stray animals.</p>
+                      </div>
+                  </div>
+              </div>
+              <a class="carousel-control-prev" href="#missionCarousel" role="button" data-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="sr-only">Previous</span>
+              </a>
+              <a class="carousel-control-next" href="#missionCarousel" role="button" data-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="sr-only">Next</span>
+              </a>
+          </div>
+      </div>
+  </section>
+  
+    
+    
+  
+    <section class="welcome-section">
+      <div class="container">
+          <h2>Welcome to Our Community!</h2>
+          <p>At Home For Hopeful Hearts, we believe every animal deserves love and care. Join us in making a difference!</p>
+  
+          <!-- Mission Statements -->
+          <div class="mission-statements">
+              <h3>We Are Here</h3>
+              <ul>
+                  <li>🐾 To provide a safe haven for abandoned and stray animals.</li>
+                  <li>📚 To promote responsible pet ownership through outreach.</li>
+                  <li>❤️ To connect animals in need with loving forever homes.</li>
+              </ul>
+          </div>
+  
+          <!-- Inspirational Quotes -->
+          <div class="quote-section">
+              <blockquote>
+                  “The greatness of a nation and its moral progress can be judged by the way its animals are treated.” 
+                  <span>- Mahatma Gandhi</span>
+              </blockquote>
+              <blockquote>
+                  “Until one has loved an animal, a part of one’s soul remains unawakened.” 
+                  <span>- Anatole France</span>
+              </blockquote>
+          </div>
+      </div>
+  </section>
+  
+    
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p>© 2024 Home for Hopeful Hearts. All rights reserved.</p>
+            <div class="social-icons">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <p><a href="privacycontact.html">Privacy Policy</a> | <a href="privacycontact.html">Contact Us</a></p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS and Dependencies -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript for Canvas Animation -->
+    <script>
+        // Canvas Animation Script
+        const canvas = document.getElementById('animationCanvas');
+        const ctx = canvas.getContext('2d');
+        let particlesArray = [];
+
+        // Create Particle
+        function Particle(x, y, directionX, directionY, size, color) {
+            this.x = x;
+            this.y = y;
+            this.directionX = directionX;
+            this.directionY = directionY;
+            this.size = size;
+            this.color = color;
+        }
+
+        // Draw Method
+        Particle.prototype.draw = function() {
+            ctx.beginPath();
+            ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2, false);
+            ctx.fillStyle = '#ff6f61';
+            ctx.fill();
+        }
+
+        // Update Method
+        Particle.prototype.update = function() {
+            if (this.x + this.size > canvas.width || this.x - this.size < 0) {
+                this.directionX = -this.directionX;
+            }
+            if (this.y + this.size > canvas.height || this.y - this.size < 0) {
+                this.directionY = -this.directionY;
+            }
+            this.x += this.directionX;
+            this.y += this.directionY;
+            this.draw();
+        }
+
+        // Initialize Particles
+        function init() {
+            particlesArray = [];
+            for (let i = 0; i < 50; i++) {
+                let size = Math.random() * 5 + 1;
+                let x = Math.random() * (innerWidth - size * 2) + size;
+                let y = Math.random() * (innerHeight - size * 2) + size;
+                let directionX = (Math.random() * 0.4) - 0.2;
+                let directionY = (Math.random() * 0.4) - 0.2;
+                let color = '#ff6f61';
+
+                particlesArray.push(new Particle(x, y, directionX, directionY, size, color));
+            }
+        }
+
+        // Animation Loop
+        function animate() {
+            requestAnimationFrame(animate);
+            ctx.clearRect(0, 0, innerWidth, innerHeight);
+
+            for (let i = 0; i < particlesArray.length; i++) {
+                particlesArray[i].update();
+            }
+        }
+
+        // Resize Event
+        window.addEventListener('resize', function() {
+            canvas.width = 800;
+            canvas.height = 400;
+            init();
+        });
+
+        // Mouse Out Event
+        window.addEventListener('mouseout', function() {
+            mouse.x = undefined;
+            mouse.y = undefined;
+        });
+
+        init();
+        animate();
+    </script>
+</body>
+</html>

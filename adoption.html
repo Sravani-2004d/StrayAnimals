@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adoption Process - Stray Animal Reporting System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Playfair+Display:wght@700&display=swap"> <!-- Google Fonts -->
+    <link rel="stylesheet" href="adoption.css"> <!-- Link to the custom CSS file -->
+    <style>
+        .required-asterisk {
+            color: red;
+            margin-left: 5px;
+        }
+        .form-control {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .btn {
+            background-color: #3498db;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #2980b9;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="container">
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                <a class="navbar-brand" href="index.html">Home</a>
+                <div class="collapse navbar-collapse">
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="adoption-process.html">Adoption Process</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <section class="hero-section">
+                <div class="hero-content">
+                    <h1>Adoption Process</h1>
+                    <p>Find your new best friend and give a stray a forever home.</p>
+                </div>
+            </section>
+            <section class="adoption-steps">
+                <div class="row step-section">
+                    <div class="col-md-6">
+                        <h2>Step 1: Browse Available Pets</h2>
+                        <p>Start by browsing through the list of available pets on our platform. Each listing includes a photo, a brief description, and details about the pet’s personality and needs.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcL9Ut3qvd9wF0jPmsURIMecMD2lI40cGdGg&s3" alt="Browse Pets" class="img-fluid rounded">
+                    </div>
+                </div>
+                <div class="row step-section">
+                    <div class="col-md-6 order-md-2">
+                        <h2>Step 2: Submit an Application</h2>
+                        <p>Once you've found a pet that you connect with, submit an adoption application through our platform. We’ll review your application and contact you for the next steps.</p>
+                    </div>
+                    <div class="col-md-6 order-md-1">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF0rGrfFbrekEPbZbZZGIvf_8yTANeowOKLA&s" alt="Submit Application" class="img-fluid rounded">
+                    </div>
+                </div>
+                <div class="row step-section">
+                    <div class="col-md-6">
+                        <h2>Step 3: Meet and Greet</h2>
+                        <p>If your application is approved, we’ll arrange a meet and greet with the pet. This is your chance to see if there’s a connection and if the pet is the right fit for your home.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <img src="data:image/jpeg;base64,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" alt="Meet and Greet" class="img-fluid rounded">
+                    </div>
+                </div>
+                <div class="row step-section">
+                    <div class="col-md-6 order-md-2">
+                        <h2>Step 4: Home Check</h2>
+                        <p>To ensure the pet’s safety and comfort, we may conduct a home check. This helps us make sure your home environment is suitable for the specific needs of the pet you wish to adopt.</p>
+                    </div>
+                    <div class="col-md-6 order-md-1">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqRkAWRJGOLY6gHpSB47H13bdTGg1qkeI4_Q&s" alt="Home Check" class="img-fluid rounded">
+                    </div>
+                </div>
+                <div class="row step-section">
+                    <div class="col-md-6">
+                        <h2>Step 5: Finalize the Adoption</h2>
+                        <p>After the home check is complete and everything looks good, it’s time to finalize the adoption! We’ll handle the paperwork, and you’ll take your new friend home.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNXiunuAxbNMdO3QfEnOOmdFk0FBcJ-cYRCA&s" alt="Finalize Adoption" class="img-fluid rounded">
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adopt a Stray Animal - Stray Animal Reporting System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container mt-5">
+        <div class="text-center mb-4">
+            <h1>Adopt a Stray Animal</h1>
+            <p class="lead">Give a loving home to a stray animal in need.</p>
+        </div>
+        <div class="adopt-form-card p-5 shadow-lg rounded">
+            <h3 class="text-center mb-4">Adoption Application</h3>
+            <form action="adoptconfirmation.html" method="post">
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label for="fullName" class="form-label">Full Name <span class="required-asterisk">*</span></label>
+                            <input type="text" class="form-control" id="fullName" placeholder="Enter your full name" required>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address <span class="required-asterisk">*</span></label>
+                            <input type="email" class="form-control" id="email" placeholder="Enter your email address" required>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group mb-3">
+                    <label for="phoneNumber" class="form-label">Phone Number <span class="required-asterisk">*</span></label>
+                    <input type="tel" class="form-control" id="phoneNumber" placeholder="Enter your phone number" required>
+                </div>
+                <div class="form-group mb-3">
+                    <label for="address" class="form-label">Address <span class="required-asterisk">*</span></label>
+                    <textarea class="form-control" id="address" rows="3" placeholder="Enter your address" required></textarea>
+                </div>
+                <div class="form-group mb-3">
+                    <label for="animalType" class="form-label">Preferred Animal Type<span class="required-asterisk">*</span></label>
+                    <select class="form-select" id="animalType" required>
+                        <option value="" disabled selected>Select animal type</option>
+                        <option value="dog">Dog</option>
+                        <option value="cat">Cat</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group mb-3">
+                    <label for="experience" class="form-label">Experience with Pets<span class="required-asterisk">*</span></label>
+                    <textarea class="form-control" id="experience" rows="3" placeholder="Describe your experience with pets" required></textarea>
+                </div>
+                <div class="form-group mb-3">
+                    <label for="homeEnvironment" class="form-label">Home Environment<span class="required-asterisk">*</span></label>
+                    <textarea class="form-control" id="homeEnvironment" rows="3" placeholder="Describe your home environment" required></textarea>
+                </div>
+                <div class="form-group mb-3">
+                    <label for="adoptReason" class="form-label">Why Do You Want to Adopt?<span class="required-asterisk">*</span></label>
+                    <textarea class="form-control" id="adoptReason" rows="3" placeholder="Tell us why you want to adopt a stray animal" required></textarea>
+                </div>
+                <div class="form-check mb-3">
+                    <input type="checkbox" class="form-check-input" id="terms" required>
+                    <label class="form-check-label" for="terms">I agree to the terms and conditions.</label>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Submit Application</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

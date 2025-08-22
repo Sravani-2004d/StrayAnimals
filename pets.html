@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Available Pets</title>
+    <style>
+    body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.home-button {
+    display: block;
+    width: 120px;
+    padding: 12px;
+    margin-bottom: 20px;
+    text-align: center;
+    background-color: #00ff00;
+    color: black;
+    text-decoration: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+
+.home-button:hover {
+    background-color: #00ff00;
+    transform: scale(1.1);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+.filter-buttons {
+    margin-bottom: 20px;
+}
+
+.filter-buttons button {
+    padding: 10px 20px;
+    margin-right: 10px;
+    cursor: pointer;
+    border: 2px solid transparent; /* Initially transparent border */
+    border-radius: 5px; /* Small rounded corners */
+    transition: background-color 0.3s, transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.filter-buttons button:hover {
+    background-color: #ddd;
+    border-color: black; /* Black border on hover */
+    transform: translateY(-5px) scale(1.05); /* Different hover effect */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.home-button:active {
+    animation: pulse 0.5s;
+}
+
+.filter-buttons button:active {
+    animation: pulse 0.5s;
+}
+
+.pet-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px; /* Add space between filters and pets */
+}
+
+.pet-card {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 20px;
+    width: calc(33.333% - 20px); /* Three cards per row */
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.pet-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.pet-card img {
+    width: 100%;
+    height: 300px; /* Set a fixed height for images */
+    object-fit: cover; /* Ensure images cover the area without distortion */
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.pet-details {
+    text-align: center;
+}
+
+.pet-details h3 {
+    margin: 0 0 10px;
+}
+
+.hidden {
+    display: none;
+}
+
+    </style>
+</head>
+<body>
+    <a class="home-button" onclick="navigateToHome()">Home</a>
+    <h1>Available Pets</h1>
+    <div class="filter-buttons">
+        <button onclick="filterPets('all')">Show All</button>
+        <button onclick="filterPets('dog')">Dogs</button>
+        <button onclick="filterPets('cat')">Cats</button>
+        <button onclick="filterPets('other')">Others</button>
+    </div>
+    <div class="pet-list">
+        <div class="pet-card dog">
+            <img src="dog sample pics/new/dog1.jpg" alt="Bella">
+            <div class="pet-details">
+                <h3>Name: Bella</h3>
+                <p>Color: white</p>
+                <p>Type: Dog</p>
+                <p>Location: chintalavalasa, Andhra Pradesh</p>
+                <p>Description: A friendly and energetic dog looking for a loving home.</p>
+            </div>
+        </div>
+        <div class="pet-card dog">
+            <img src="dog sample pics/new/dog2.jpg" alt="Max">
+            <div class="pet-details">
+                <h3>Name: Max</h3>
+                <p>Color: Golden</p>
+                <p>Type: Dog</p>
+                <p>Location: Denkada, Andhra Pradesh</p>
+                <p>Description: A loyal and protective dog, perfect for families.</p>
+            </div>
+        </div>
+        <div class="pet-card cat">
+            <img src="dog sample pics/new/cat/cat1.jpg" alt="Whiskers">
+            <div class="pet-details">
+                <h3>Name: Whiskers</h3>
+                <p>Color: Black</p>
+                <p>Type: Cat</p>
+                <p>Location:Salur, Andhra Pradesh</p>
+                <p>Description: A calm and affectionate cat who loves to cuddle.</p>
+            </div>
+        </div>
+        <div class="pet-card cat">
+            <img src="dog sample pics/new/cat/cat2.jpg" alt="Luna">
+            <div class="pet-details">
+                <h3>Name: Luna</h3>
+                <p>Color: Brown</p>
+                <p>Type: Cat</p>
+                <p>Location: Bobbili, Andhra Pradesh</p>
+                <p>Description: A playful and curious cat who enjoys exploring.</p>
+            </div>
+        </div>
+        <div class="pet-card dog">
+            <img src="dog sample pics/new/dog3.jpeg" alt="Charlie">
+            <div class="pet-details">
+                <h3>Name: Charlie</h3>
+                <p>Color: white</p>
+                <p>Type: Dog</p>
+                <p>Location: Denkada, Andhra Pradesh</p>
+                <p>Description: A gentle and loving dog who gets along well with children.</p>
+            </div>
+        </div>
+        <div class="pet-card other">
+            <img src="dog sample pics/new/bird/bird2.jpg" alt="Tweety">
+            <div class="pet-details">
+                <h3>Name: Tweety</h3>
+                <p>Color: Grey</p>
+                <p>Type: Bird</p>
+                <p>Location: Vizianagram, Andhra Pradesh</p>
+                <p>Description: A cheerful and talkative bird who enjoys mimicking sounds.</p>
+            </div>
+        </div>
+        <div class="pet-card other">
+            <img src="dog sample pics/new/bird/bird1.jpg" alt="Polly">
+            <div class="pet-details">
+                <h3>Name: Polly</h3>
+                <p>Color: Green</p>
+                <p>Type: Bird</p>
+                <p>Location: Vishakapatnam, Andhra Pradesh</p>
+                <p>Description: A friendly parrot who loves to sing.</p>
+            </div>
+        </div>
+    </div>
+    <script>
+        function filterPets(type) {
+            var pets = document.getElementsByClassName('pet-card');
+            for (var i = 0; i < pets.length; i++) {
+                if (type === 'all') {
+                    pets[i].classList.remove('hidden');
+                } else {
+                    if (pets[i].classList.contains(type)) {
+                        pets[i].classList.remove('hidden');
+                    } else {
+                        pets[i].classList.add('hidden');
+                    }
+                }
+            }
+        }
+
+        function navigateToHome() {
+            window.location.href = 'index.html';
+        }
+    </script>
+</body>
+</html>

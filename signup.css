@@ -1,0 +1,38 @@
+body {
+    background: url('https://assets.gogetfunding.com/wp-content/uploads/2023/12/8347022/img/cimg_8347022_1705994919.png') no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    font-family: 'Raleway', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.signup-container {
+    position: relative;
+    background: rgba(255, 255, 255, 0.9); /* Slightly transparent white background */
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    z-index: 10;
+}
+
+.signup-title {
+    font-family: 'Pacifico', cursive;
+    font-size: 2.8rem;
+    color: #f5576c;
+    margin-bottom: 25px;
+}
+
+.signup-subtitle {
+    font-size: 1.3rem;
+    color: #777;
+    margin-bottom: 35px;
+}
+
+/* Other styles remain the same as previously defined */

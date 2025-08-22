@@ -1,0 +1,221 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .donate-container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .header {
+    background-color: #333;
+    padding: 20px;
+    text-align: center;
+    color: #fff;
+  }
+  
+  .header .logo {
+    max-width: 150px;
+  }
+  
+  .nav {
+    margin-top: 10px;
+  }
+  
+  .nav a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .nav a.active {
+    text-decoration: underline;
+  }
+  
+  .hero {
+    background-image: url('https://generated-assets.prod.myninja.ai/3dcac397-10c2-482e-960e-5896fbeeba88/c2700c6e-5126-427c-9aa0-1da6dd5e5bf0_0.png');
+    background-size: cover;
+    background-position: center;
+    color: #f2e6e6f4;
+    padding: 30px 20px;
+    text-align: center;
+  }
+  
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    margin-bottom: 20px;
+  }
+  
+  .hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+  }
+  
+  .hero .btn {
+    padding: 10px 30px;
+    font-size: 18px;
+  }
+  
+  .ways-to-donate {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 20px;
+    background-color: #fff;
+  }
+  
+  .way {
+    text-align: center;
+    max-width: 300px;
+  }
+  
+  .way img {
+    max-width: 100%;
+    border-radius: 10px;
+  }
+  
+  .way h2 {
+    font-family: 'Playfair Display', serif;
+    margin-top: 15px;
+    font-size: 24px;
+  }
+  
+  .way p {
+    font-size: 16px;
+    margin-top: 10px;
+  }
+  
+  .impact {
+    background-color: #f0f0f0;
+    text-align: center;
+    padding: 50px 20px;
+  }
+  
+  .impact h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 20px;
+  }
+  
+  .impact p {
+    font-size: 18px;
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+  }
+  
+  .impact img {
+    max-width: 100%;
+    border-radius: 10px;
+  }
+  
+  .footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+  }
+  
+  .footer p {
+    margin: 0;
+  }
+
+  body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    background-color: #f8f9fa;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #343a40;
+}
+
+.header .logo {
+    max-width: 50px;
+}
+
+.header .nav a {
+    color: #ffffff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    background: url('https://generated-assets.prod.myninja.ai/3dcac397-10c2-482e-960e-5896fbeeba88/c2700c6e-5126-427c-9aa0-1da6dd5e5bf0_0.png') no-repeat center center/cover;
+    color: #fff;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+}
+
+.ways-to-donate {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 20px;
+}
+
+.way {
+    text-align: center;
+    max-width: 300px;
+}
+
+.way img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.way h2 {
+    font-family: 'Playfair Display', serif;
+    margin-top: 20px;
+    font-size: 1.5rem;
+}
+
+.impact {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #ffffff;
+}
+
+.donation-form-section {
+    padding: 50px 20px;
+    background-color: #e9ecef;
+}
+
+.donation-form-section h2 {
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.donation-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.donation-form .form-label {
+    font-weight: bold;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #343a40;
+    color: #ffffff;
+}
+
+
+
+  

@@ -1,0 +1,103 @@
+/* General styling for both Login, Signup, and Forgot Password pages */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background-color: #f7f7f7;
+}
+
+/* Styling for the container */
+.container-fluid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Background image for the login and signup pages */
+.bg-login {
+    background-image: url('https://generated-assets.prod.myninja.ai/fd9f4a46-ef2a-4a44-8309-2479e4cbd67e/59a26654-c05d-4efd-ad97-923b4860c9c2_0.jpeg');
+    background-size: cover; /* Ensures the image covers the container */
+    background-position: center; /* Centers the image */
+    background-repeat: no-repeat; /* Prevents tiling */
+    height: 100vh; /* Full viewport height */
+    width: 100%; /* Full width */
+}
+
+.bg-signup {
+    background-image: url('https://generated-assets.prod.myninja.ai/32b06049-e48a-4ec0-bcfe-76e9451c171f/6b6cd280-7cad-40c5-81a7-a1a72e39ece4_0.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.bg-forgot-password {
+    background-image: url('https://generated-assets.prod.myninja.ai/ce362f8d-d08d-4ad4-8c11-44926e5ae5c3/59f178e7-119d-44c5-8cb5-3981e79718cb_2.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+/* Styling for the form card */
+.login-card {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 30px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+}
+
+/* Button styling */
+.btn-primary {
+    background-color: #ff6f61;
+    border: none;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+.btn-primary:hover {
+    background-color: #ff4b47;
+}
+
+/* Input fields */
+.form-control {
+    border-radius: 20px;
+    padding: 10px;
+}
+
+/* Navigation bar for Home button */
+.navbar {
+    padding: 1px;
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Home button style */
+.navbar-brand {
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+}
+
+.navbar-brand:hover {
+    color: #ff6f61;
+    text-decoration: rgb(84, 28, 2) wavy underline;;
+}
+
+/* Text links in the form */
+.text-secondary {
+    color: #999;
+    text-decoration: none;
+}
+
+.text-secondary:hover {
+    color: #ff6f61;
+    text-decoration: underline;
+}
+
+
+
+
+

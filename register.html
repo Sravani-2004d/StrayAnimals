@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register a Stray Animal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="register.css">
+    <script src="register.js" defer></script>
+    <style>
+        .required-asterisk {
+            color: red;
+            margin-left: 5px;
+        }
+        .form-control {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .btn {
+            background-color: #3498db;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <div class="registration-container">
+        <header class="header">
+            <img src="data:image/jpeg;base64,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" class="logo" alt="Stray Animal Help Logo">
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="register.html" class="active">Register</a>
+            </nav>
+        </header>
+
+        <section class="form-section">
+            <h1>Register a Stray Animal</h1>
+            <p>Please provide the following details to help us take care of the stray animal.</p>
+
+            <form id="registrationForm" action="#" method="POST" enctype="multipart/form-data">
+                <div class="form-group">
+                    <label for="animalName">Animal Name (if known):</label>
+                    <input type="text" id="animalName" name="animalName" class="form-control" placeholder="Enter the animal's name">
+                </div>
+
+                <div class="form-group">
+                    <label for="animalType">Animal Type:<span class="required-asterisk">*</label>
+                    <select id="animalType" name="animalType" class="form-control">
+                        <option value="dog">Dog</option>
+                        <option value="cat">Cat</option>
+                        <option value="bird">Bird</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="animalColor">Animal Color:<span class="required-asterisk">*</label>
+                    <input type="text" id="animalColor" name="animalColor" class="form-control" placeholder="Enter the color of the animal">
+                </div>
+
+                <div class="form-group">
+                    <label for="animalLocation">Location Found:<span class="required-asterisk">*</label>
+                    <input type="text" id="animalLocation" name="animalLocation" class="form-control" placeholder="Enter the address where the animal was found">
+                </div>
+
+                <div class="form-group">
+                    <label for="animalImage">Upload an Image:<span class="required-asterisk">*</label>
+                    <input type="file" id="animalImage" name="animalImage" class="form-control">
+                </div>
+
+                <div class="form-group">
+                    <label for="additionalInfo">Description:</label>
+                    <textarea id="additionalInfo" name="additionalInfo" class="form-control" rows="4" placeholder="Provide a brief description of the animal"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </div>
+            </form>
+
+            <div id="quoteMessage" class="quote-message">
+                <h2>Thank you for your kindness!</h2>
+                <p>"The greatness of a nation and its moral progress can be judged by the way its animals are treated." — Mahatma Gandhi</p>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>© 2024 Stray Animal Help. All Rights Reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
+
+
+
+
+
+<!-- old -->
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register a Stray Animal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="register.css">
+    <script src="register.js" defer></script>
+</head>
+<body>
+    <div class="registration-container">
+        <header class="header">
+            <img src="file:///C:/Users/G.SRAVANI/OneDrive/imp%20srp%20image3.jpg" class="logo" alt="Stray Animal Help Logo">
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="register.html" class="active">Register</a>
+            </nav>
+        </header>
+
+        <section class="form-section">
+            <h1>Register a Stray Animal</h1>
+            <p>Please provide the following details to help us take care of the stray animal.</p>
+
+            <form id="registrationForm" action="#" method="POST" enctype="multipart/form-data">
+                <div class="form-group">
+                    <label for="animalName">Animal Name (if known):</label>
+                    <input type="text" id="animalName" name="animalName" class="form-control" placeholder="Enter the animal's name">
+                </div>
+
+                <div class="form-group">
+                    <label for="animalType">Animal Type:</label>
+                    <select id="animalType" name="animalType" class="form-control">
+                        <option value="dog">Dog</option>
+                        <option value="cat">Cat</option>
+                        <option value="bird">Bird</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="animalColor">Animal Color:</label>
+                    <input type="text" id="animalColor" name="animalColor" class="form-control" placeholder="Enter the color of the animal">
+                </div>
+
+                <div class="form-group">
+                    <label for="animalLocation">Location Found:</label>
+                    <input type="text" id="animalLocation" name="animalLocation" class="form-control" placeholder="Enter the address where the animal was found">
+                </div>
+
+                <div class="form-group">
+                    <label for="animalImage">Upload an Image:</label>
+                    <input type="file" id="animalImage" name="animalImage" class="form-control">
+                </div>
+
+                <div class="form-group">
+                    <label for="additionalInfo">Description:</label>
+                    <textarea id="additionalInfo" name="additionalInfo" class="form-control" rows="4" placeholder="Provide a brief description of the animal"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </div>
+            </form>
+
+            <div id="quoteMessage" class="quote-message">
+                <h2>Thank you for your kindness!</h2>
+                <p>"The greatness of a nation and its moral progress can be judged by the way its animals are treated." — Mahatma Gandhi</p>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>&copy; 2024 Stray Animal Help. All Rights Reserved.</p>
+        </footer>
+    </div>
+</body>
+</html> -->
